@@ -7,11 +7,13 @@ One-time buy, included in the price of the book ($9.99 Kindle).
 
 The code comes with the book *AI SEO for the Rest of Us*. Buy the
 book and you are entitled to use the code — but you have to ask
-for it: email Stephen at stephen@stephenv.net and say you bought
-the book, and he will send you the program. You get the Python
-program, and a ready-to-run Windows app as well if you do not
-have Python. The code itself is not in this repository; this page
-only describes the program.
+for it: email Stephen at stephen@stephenv.net with your Amazon
+order confirmation for the book — forward the order email, or
+send a screenshot showing the title and the order number — and
+he will send you the program. You get the Python program, and a
+ready-to-run Windows app as well if you do not have Python. The
+code itself is not in this repository; this page only describes
+the program.
 
 ## What it is
 
