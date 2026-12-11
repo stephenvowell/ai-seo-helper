@@ -10,10 +10,11 @@ book and you are entitled to use the code — but you have to ask
 for it: email Stephen at stephen@stephenv.net with your Amazon
 order confirmation for the book — forward the order email, or
 send a screenshot showing the title and the order number — and
-he will send you the program. You get the Python program, and a
-ready-to-run Windows app as well if you do not have Python. The
-code itself is not in this repository; this page only describes
-the program.
+he will send you the program. The book publishes January 2,
+2027 — the code is available from then. You get the Python
+program, and a ready-to-run Windows app as well if you do not
+have Python. The code itself is not in this repository; this page
+only describes the program.
 
 ## What it is
 
